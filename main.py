@@ -63,8 +63,11 @@ def ask_claude(question):
         # Correctly get the text content from Claude's response blocks
         response_text = ""
         for block in message.content:
-            if hasattr(block, 'text'):
-                response_text += block.text
+            # Use getattr with a default to safely access 'text' attribute
+            # This handles different block types without triggering type checker errors
+            text_val = getattr(block, 'text', None)
+            if text_val:
+                response_text += text_val
         
         response_time = time.time() - start_time
         return {
