@@ -60,9 +60,15 @@ def ask_claude(question):
                 "role": "user",
                 "content": question
             }])
+        # Correctly get the text content from Claude's response blocks
+        response_text = ""
+        for block in message.content:
+            if hasattr(block, 'text'):
+                response_text += block.text
+        
         response_time = time.time() - start_time
         return {
-            "response": message.content[0].text,
+            "response": response_text,
             "time": response_time,
             "tokens": message.usage.input_tokens + message.usage.output_tokens
         }
@@ -83,10 +89,16 @@ def ask_groq(question):
             }],
             max_tokens=500)
         response_time = time.time() - start_time
+        # Safely handle usage and content
+        content = chat_completion.choices[0].message.content or ""
+        tokens = 0
+        if chat_completion.usage:
+            tokens = chat_completion.usage.total_tokens
+
         return {
-            "response": chat_completion.choices[0].message.content,
+            "response": content,
             "time": response_time,
-            "tokens": chat_completion.usage.total_tokens
+            "tokens": tokens
         }
     except Exception as e:
         print(f"   ❌ Groq error: {e}")
@@ -130,7 +142,8 @@ Be objective and fair. Score based on quality, not model preference."""
             temperature=0.3  # Lower temp for more consistent scoring
         )
 
-        result_text = response_obj.choices[0].message.content.strip()
+        raw_content = response_obj.choices[0].message.content
+        result_text = raw_content.strip() if raw_content else "{}"
 
         # Clean up response (remove markdown if present)
         if "```" in result_text:
