@@ -136,7 +136,7 @@ Be objective and fair. Score based on quality, not model preference."""
 
     try:
         response_obj = openai_client.chat.completions.create(
-            model="gpt-4-turbo",
+            model="gpt-4o",
             messages=[{
                 "role": "user",
                 "content": judge_prompt
@@ -369,3 +369,4 @@ with open('eval_results.json', 'w') as f:
 print("\n💾 Detailed results saved to: eval_results.json")
 print("📁 You can download this file from the Files panel")
 print("\n🎉 Use these numbers in your PRD and resume!")
+

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "entry_level_tech",
+    "resume": "Recent CS graduate from UC Berkeley. Completed 3 internships at startups. Built mobile apps using React Native and Node.js. Led hackathon team that won 1st place. Skills: JavaScript, Python, React, Git, AWS basics. GPA: 3.7.",
+    "job_description": "Entry-Level Software Engineer at Google. Requirements: CS degree, knowledge of data structures and algorithms, proficiency in one programming language (Java, Python, or C++), understanding of software development lifecycle. Responsibilities: Write clean code, collaborate with senior engineers, participate in code reviews, contribute to large-scale systems.",
+    "expected_question_types": ["technical coding", "collaboration", "learning mindset"]
+  },
+  {
+    "id": 2,
+    "category": "entry_level_pm",
+    "resume": "Recent MBA graduate with 2 years as business analyst. Led user research for 3 features at fintech startup. Created product roadmaps and wireframes. Analyzed metrics to drive product decisions. Skills: SQL, Figma, A/B testing, stakeholder management.",
+    "job_description": "Associate Product Manager at Stripe. Requirements: 0-2 years PM experience, strong analytical skills, customer empathy, ability to work cross-functionally. Responsibilities: Define product features, work with engineering and design, analyze user data, run experiments, communicate with stakeholders.",
+    "expected_question_types": ["product sense", "data analysis", "stakeholder management"]
+  },
+  {
+    "id": 3,
+    "category": "entry_level_tech",
+    "resume": "Bootcamp graduate (App Academy). Previously worked 3 years as accountant. Built 4 full-stack projects including e-commerce platform and social network clone. Skills: Ruby on Rails, JavaScript, PostgreSQL, HTML/CSS. Career changer passionate about tech.",
+    "job_description": "Junior Full-Stack Developer at startup. Requirements: 1+ year coding experience or bootcamp graduate, knowledge of front-end and back-end technologies, ability to learn quickly. Responsibilities: Build features end-to-end, fix bugs, write tests, contribute to team decisions.",
+    "expected_question_types": ["career transition", "technical skills", "startup mindset"]
+  },
+  {
+    "id": 4,
+    "category": "mid_level_transition",
+    "resume": "5 years as Financial Analyst at JP Morgan. Led process improvements that saved $2M annually. Managed cross-functional projects with 10+ stakeholders. Built financial models and dashboards. MBA candidate. Want to transition to Tech PM to combine analytical skills with product thinking.",
+    "job_description": "Product Manager at fintech startup (Series B). Requirements: 3-5 years experience in finance, tech, or consulting. Strong analytical skills, customer focus, ability to define and ship products. Responsibilities: Own product roadmap for payments platform, define features, work with engineers and designers, analyze metrics.",
+    "expected_question_types": ["career transition", "transferable skills", "product strategy", "finance knowledge"]
+  },
+  {
+    "id": 5,
+    "category": "mid_level_transition",
+    "resume": "7 years as high school teacher (STEM subjects). Redesigned curriculum increasing student engagement 40%. Led teacher training workshops. Created educational apps used by 500+ students. Completed UX design bootcamp. Portfolio of 3 case studies. Want to become UX designer to design learning experiences at scale.",
+    "job_description": "UX Designer at EdTech company. Requirements: 2-3 years UX design experience or strong portfolio, user research skills, prototyping ability, understanding of design systems. Responsibilities: Conduct user research, create wireframes and prototypes, collaborate with product and engineering, design for K-12 education platform.",
+    "expected_question_types": ["career transition", "teaching/education background", "user empathy", "portfolio projects"]
+  },
+  {
+    "id": 6,
+    "category": "entry_level_healthcare",
+    "resume": "Recent graduate with Biology degree and health informatics minor. Interned at hospital analyzing patient data. Created dashboards for clinical staff. Familiar with healthcare regulations (HIPAA). Skills: Python, R, SQL, Tableau, basic ML. Passionate about healthcare technology.",
+    "job_description": "Junior Data Analyst at health tech startup. Requirements: Degree in life sciences, statistics, or related field. Basic programming skills (Python/R), understanding of healthcare data, analytical mindset. Responsibilities: Analyze patient outcomes data, build dashboards, support clinical team with insights, ensure HIPAA compliance.",
+    "expected_question_types": ["healthcare knowledge", "data analysis", "technical skills", "compliance awareness"]
+  },
+  {
+    "id": 7,
+    "category": "mid_level_tech",
+    "resume": "4 years as Software Engineer at Amazon. Built features for Alexa used by 100M+ users. Led 2 junior engineers. Proficient in Java, AWS, microservices. Participated in on-call rotation. Seeking PM role to have broader product impact beyond code.",
+    "job_description": "Technical Product Manager at Meta. Requirements: 3-5 years as engineer or PM, strong technical background, ability to work with engineering teams, data-driven decision making. Responsibilities: Define technical roadmap for messaging platform, make build vs buy decisions, work with 10+ engineers, analyze usage data.",
+    "expected_question_types": ["engineer to PM transition", "technical depth", "scale challenges", "leadership"]
+  },
+  {
+    "id": 8,
+    "category": "entry_level_finance",
+    "resume": "Recent finance graduate. Completed 2 internships at investment banks. Built financial models for M&A deals. Strong Excel and PowerPoint skills. Passed CFA Level 1. Interests: corporate finance, investment banking.",
+    "job_description": "Financial Analyst at tech company. Requirements: Finance degree, strong analytical and modeling skills, Excel proficiency, attention to detail. Responsibilities: Build financial models, support budgeting and forecasting, analyze company performance, create presentations for leadership.",
+    "expected_question_types": ["technical finance skills", "modeling experience", "attention to detail", "communication"]
+  },
+  {
+    "id": 9,
+    "category": "mid_level_transition",
+    "resume": "6 years as Marketing Manager at consumer goods company. Launched 5 product campaigns driving 30% sales growth. Led market research and customer segmentation. Managed $2M budget. Want to transition to Product Marketing Manager in tech to work on software products.",
+    "job_description": "Product Marketing Manager at SaaS company. Requirements: 3-5 years marketing experience, B2B or tech experience preferred, strong messaging and positioning skills, data-driven. Responsibilities: Develop go-to-market strategy, create messaging, enable sales team, analyze market trends, launch new features.",
+    "expected_question_types": ["marketing to PMM transition", "B2C to B2B shift", "tech industry knowledge", "messaging skills"]
+  },
+  {
+    "id": 10,
+    "category": "entry_level_tech",
+    "resume": "Junior year CS student at MIT. 2 internships at Microsoft and Dropbox. Published research paper on machine learning. Teaching assistant for algorithms course. Skills: Python, Java, TensorFlow, strong math background. Looking for ML engineering internship.",
+    "job_description": "Machine Learning Intern at OpenAI. Requirements: Currently pursuing CS/ML degree, strong programming skills (Python), understanding of ML fundamentals, research experience preferred. Responsibilities: Implement ML algorithms, run experiments, analyze results, contribute to research projects.",
+    "expected_question_types": ["research experience", "ML technical depth", "academic background", "curiosity"]
+  },
+  {
+    "id": 11,
+    "category": "mid_level_healthcare",
+    "resume": "5 years as Registered Nurse in ICU. Led quality improvement initiative reducing patient falls 50%. Trained 20+ new nurses. Completed Healthcare MBA. Want to work in healthcare operations/admin to improve systems at scale.",
+    "job_description": "Healthcare Operations Manager at hospital system. Requirements: Clinical background (nursing, allied health), 3-5 years experience, understanding of hospital operations, process improvement skills. Responsibilities: Optimize patient flow, reduce wait times, manage staffing, implement quality initiatives.",
+    "expected_question_types": ["clinical to operations transition", "quality improvement", "leadership", "systems thinking"]
+  },
+  {
+    "id": 12,
+    "category": "entry_level_design",
+    "resume": "Recent design school graduate. 3 internships at agencies. Portfolio includes app redesigns, brand identities, and web designs. Skills: Figma, Adobe Creative Suite, prototyping, user testing. Active on Dribbble with 1K followers.",
+    "job_description": "Junior Product Designer at Airbnb. Requirements: Design degree or bootcamp, strong portfolio, proficiency in design tools, user-centered mindset. Responsibilities: Design features for web and mobile, collaborate with PM and engineers, conduct user research, iterate based on feedback.",
+    "expected_question_types": ["portfolio discussion", "design process", "collaboration", "user research"]
+  },
+  {
+    "id": 13,
+    "category": "mid_level_transition",
+    "resume": "8 years as Management Consultant at McKinsey. Led strategy projects for Fortune 500 clients across healthcare, retail, finance. Managed teams of 5+ consultants. MBA from Wharton. Want to transition to internal strategy role at tech company.",
+    "job_description": "Corporate Strategy Manager at Amazon. Requirements: 5-7 years consulting or strategy experience, MBA preferred, strong analytical and communication skills. Responsibilities: Develop long-term strategy, analyze market opportunities, support M&A decisions, work with senior leadership.",
+    "expected_question_types": ["consulting to corporate transition", "strategic thinking", "frameworks", "leadership impact"]
+  },
+  {
+    "id": 14,
+    "category": "entry_level_data",
+    "resume": "Recent Statistics graduate with data science minor. 2 internships analyzing customer data. Built predictive models using Python and R. Strong SQL skills. Completed 3 Kaggle competitions. Looking for first data scientist role.",
+    "job_description": "Data Scientist at Spotify. Requirements: Degree in statistics, CS, or related field. Programming skills (Python/R), SQL proficiency, understanding of ML algorithms, curiosity about data. Responsibilities: Analyze user behavior, build recommendation models, run A/B tests, communicate insights to non-technical stakeholders.",
+    "expected_question_types": ["technical ML skills", "SQL and data manipulation", "communication", "curiosity"]
+  },
+  {
+    "id": 15,
+    "category": "mid_level_tech",
+    "resume": "5 years as Product Manager at early-stage startups. Launched 3 products from 0-to-1. Led discovery with 100+ user interviews. Worked closely with engineering teams of 5-10 people. 1 product achieved product-market fit with 10K users. Want to join larger company to learn at scale.",
+    "job_description": "Senior Product Manager at Salesforce. Requirements: 5+ years PM experience, track record of shipping products, strong leadership and communication, experience with enterprise software. Responsibilities: Own roadmap for CRM platform feature, lead cross-functional team of 15+, define metrics and success criteria.",
+    "expected_question_types": ["startup to enterprise transition", "0-to-1 experience", "scaling", "enterprise mindset"]
+  },
+  {
+    "id": 16,
+    "category": "entry_level_ops",
+    "resume": "Recent graduate with Supply Chain Management degree. Interned at logistics company optimizing delivery routes. Strong Excel and data analysis skills. Lean Six Sigma Green Belt certified. Interest in operations and process improvement.",
+    "job_description": "Operations Analyst at DoorDash. Requirements: Degree in operations, engineering, or related field. Analytical skills, Excel/SQL, problem-solving mindset. Responsibilities: Optimize delivery logistics, analyze operational metrics, identify inefficiencies, support market launches.",
+    "expected_question_types": ["operations knowledge", "analytical skills", "process improvement", "logistics"]
+  },
+  {
+    "id": 17,
+    "category": "mid_level_transition",
+    "resume": "6 years as Electrical Engineer at aerospace company. Designed avionics systems. Led hardware testing and validation. Want to transition to software/embedded systems engineering to work on consumer products instead of defense.",
+    "job_description": "Embedded Systems Engineer at Tesla. Requirements: 3-5 years hardware or embedded systems experience, programming skills (C/C++), understanding of electronics, debugging skills. Responsibilities: Develop firmware for vehicle systems, debug hardware/software interfaces, collaborate with hardware team.",
+    "expected_question_types": ["hardware to embedded SW transition", "technical skills transfer", "motivation for change", "automotive interest"]
+  },
+  {
+    "id": 18,
+    "category": "entry_level_content",
+    "resume": "Recent English/Communications graduate. Ran college newspaper as editor-in-chief. Freelanced as content writer for 3 tech blogs. 10K Twitter followers writing about tech. SEO knowledge. Portfolio of 20+ published articles.",
+    "job_description": "Content Marketing Associate at HubSpot. Requirements: Degree in marketing, communications, or English. Strong writing skills, understanding of SEO, social media savvy. Responsibilities: Write blog posts, create social content, optimize for SEO, analyze content performance.",
+    "expected_question_types": ["writing samples", "SEO knowledge", "content strategy", "growth mindset"]
+  },
+  {
+    "id": 19,
+    "category": "mid_level_tech",
+    "resume": "7 years as UX Researcher at Facebook. Conducted 200+ user studies across 5 products. Led research for WhatsApp redesign used by 2B+ users. Expertise in qual and quant methods. Published 2 research papers. Want to transition to Research PM role for more product impact.",
+    "job_description": "Product Manager, User Research at Google. Requirements: 5+ years research experience, deep understanding of user research methods, ability to translate insights to product decisions, stakeholder management. Responsibilities: Lead research strategy, conduct foundational studies, partner with PM teams, influence product roadmap.",
+    "expected_question_types": ["researcher to PM transition", "research methodology", "influence without authority", "product thinking"]
+  },
+  {
+    "id": 20,
+    "category": "entry_level_sales",
+    "resume": "Recent business graduate. Sales intern at 2 SaaS companies. Closed 15 deals totaling $50K. Cold called 100+ prospects. Familiar with Salesforce. High energy, competitive, loves talking to customers. Want to join sales team at fast-growing startup.",
+    "job_description": "Sales Development Representative at Snowflake. Requirements: 0-1 years sales experience, strong communication skills, resilience, coachability, interest in tech. Responsibilities: Generate leads through outbound calls/emails, qualify prospects, book meetings for Account Executives, hit monthly quotas.",
+    "expected_question_types": ["sales skills", "resilience and rejection", "communication", "quota attainment"]
+  }
+]
